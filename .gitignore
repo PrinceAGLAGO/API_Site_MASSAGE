@@ -1,0 +1,69 @@
+# Variables d'environnement
+.env
+.env.local
+.env.production
+
+# Base de données
+db.sqlite3
+*.sqlite3
+
+# Médias
+media/
+
+# Cache et fichiers temporaires
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.log
+*.cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environnement virtuel
+venv/
+env/
+ENV/
+venv_modulemassaage/
+venv*/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# Django
+staticfiles/
+*.pot
+*.mo
+local_settings.py
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Fichiers de backup
+*.bak
+*.backup
+*.old
+*.tmp
+
+# Logs
+logs/
+*.log.*
+
+# Fichiers de configuration sensibles
+secrets.json
+config.json

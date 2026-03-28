@@ -1,0 +1,141 @@
+[
+    {
+        "model": "massages.massage",
+        "pk": 1,
+        "fields": {
+            "name": "Massage Suédois",
+            "slug": "massage-suedois",
+            "description": "Un massage classique suédois qui utilise des mouvements longs et fluides pour détendre les muscles, améliorer la circulation et réduire le stress. Idéal pour une relaxation complète du corps.",
+            "short_description": "Massage relaxant traditionnel pour le bien-être général",
+            "duration_min": 60,
+            "price": "65.00",
+            "benefits": "Réduction du stress, amélioration de la circulation, détente musculaire profonde, élimination des toxines",
+            "is_active": true,
+            "created_at": "2024-01-01T10:00:00Z"
+        }
+    },
+    {
+        "model": "massages.massage",
+        "pk": 2,
+        "fields": {
+            "name": "Massage Deep Tissue",
+            "slug": "massage-deep-tissue",
+            "description": "Un massage thérapeutique profond qui cible les tensions musculaires chroniques. Utilise des pressions intenses pour libérer les nœuds et les adhérences musculaires.",
+            "short_description": "Massage thérapeutique profond pour les tensions chroniques",
+            "duration_min": 90,
+            "price": "95.00",
+            "benefits": "Soulagement des douleurs chroniques, amélioration de la mobilité, réduction des inflammations",
+            "is_active": true,
+            "created_at": "2024-01-01T10:00:00Z"
+        }
+    },
+    {
+        "model": "massages.massage",
+        "pk": 3,
+        "fields": {
+            "name": "Massage Relaxant",
+            "slug": "massage-relaxant",
+            "description": "Un massage doux et apaisant parfait pour se détendre. Utilise des huiles essentielles et des mouvements légers pour calmer le système nerveux.",
+            "short_description": "Session de relaxation complète avec huiles essentielles",
+            "duration_min": 45,
+            "price": "50.00",
+            "benefits": "Réduction de l'anxiété, amélioration du sommeil, relaxation profonde du corps et de l'esprit",
+            "is_active": true,
+            "created_at": "2024-01-01T10:00:00Z"
+        }
+    },
+    {
+        "model": "massages.massage",
+        "pk": 4,
+        "fields": {
+            "name": "Massage Sportif",
+            "slug": "massage-sportif",
+            "description": "Spécialement conçu pour les athlètes, ce massage prépare les muscles à l'effort ou aide à la récupération après une activité physique intense.",
+            "short_description": "Massage pour athlètes et sportifs",
+            "duration_min": 75,
+            "price": "80.00",
+            "benefits": "Prévention des blessures, accélération de la récupération, amélioration des performances sportives",
+            "is_active": true,
+            "created_at": "2024-01-01T10:00:00Z"
+        }
+    },
+    {
+        "model": "massages.massage",
+        "pk": 5,
+        "fields": {
+            "name": "Massage aux Pierres Chaudes",
+            "slug": "massage-pierres-chaudes",
+            "description": "Un massage unique qui combine des pierres volcaniques chaudes avec des techniques traditionnelles. La chaleur des pierres pénètre profondément dans les muscles pour une relaxation intense.",
+            "short_description": "Massage thérapeutique avec pierres volcaniques chaudes",
+            "duration_min": 90,
+            "price": "110.00",
+            "benefits": "Détente musculaire profonde, amélioration de la circulation, réduction du stress et des tensions",
+            "is_active": true,
+            "created_at": "2024-01-01T10:00:00Z"
+        }
+    },
+    {
+        "model": "products.product",
+        "pk": 1,
+        "fields": {
+            "name": "Huile de Massage Relaxante",
+            "slug": "huile-de-massage-relaxante",
+            "description": "Huile de massage premium à la lavande et camomille, formulée pour une relaxation profonde. Texture non grasse, absorption rapide et parfum apaisant.",
+            "short_description": "Huile essentielle pour massage relaxant 100ml",
+            "price": "28.00",
+            "stock": 25,
+            "category": "Huiles",
+            "is_available": true,
+            "is_featured": true,
+            "created_at": "2024-01-01T10:00:00Z"
+        }
+    },
+    {
+        "model": "products.product",
+        "pk": 2,
+        "fields": {
+            "name": "Bougie Parfumée Spa",
+            "slug": "bougie-parfumee-spa",
+            "description": "Bougie artisanale au parfum eucalyptus et menthe, créant une atmosphère spa à domicile. Durée de combustion : 40 heures. Cire naturelle et mèche en coton.",
+            "short_description": "Bougie parfumée pour ambiance spa",
+            "price": "18.00",
+            "stock": 40,
+            "category": "Bougies",
+            "is_available": true,
+            "is_featured": false,
+            "created_at": "2024-01-01T10:00:00Z"
+        }
+    },
+    {
+        "model": "products.product",
+        "pk": 3,
+        "fields": {
+            "name": "Sels de Bain Détente",
+            "slug": "sels-de-bain-detente",
+            "description": "Mélange de sels marins et sels d'Epsom aux huiles essentielles de géranium et ylang-ylang. Idéal pour soulager les tensions musculaires après une longue journée.",
+            "short_description": "Sels de bain thérapeutiques 500g",
+            "price": "22.00",
+            "stock": 30,
+            "category": "Bains",
+            "is_available": true,
+            "is_featured": true,
+            "created_at": "2024-01-01T10:00:00Z"
+        }
+    },
+    {
+        "model": "products.product",
+        "pk": 4,
+        "fields": {
+            "name": "Roll-on Anti-Stress",
+            "slug": "roll-on-anti-stress",
+            "description": "Roll-on pratique avec huiles essentielles de bergamote et encens. Appliquer sur les poignets et températures pour un soulagement rapide du stress.",
+            "short_description": "Roll-on d'huiles essentielles anti-stress 10ml",
+            "price": "15.00",
+            "stock": 50,
+            "category": "Aromathérapie",
+            "is_available": true,
+            "is_featured": false,
+            "created_at": "2024-01-01T10:00:00Z"
+        }
+    }
+]
